@@ -1,0 +1,30 @@
+{
+  "trade_date": "2026-11-18",
+  "ok": false,
+  "fatal": true,
+  "schedule": "运行日 2026-11-18（LA）｜已逾时，剩余 -6 分钟｜截止 BJ 2026-11-18 02:00 = LA 2026-11-17 10:00",
+  "expected_revenue": null,
+  "submission_path": null,
+  "steps": [
+    {
+      "name": "preflight",
+      "ok": false,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "PipelineError: 已过截止 6 分钟（截止 BJ 11-18 02:00）"
+    }
+  ],
+  "warnings": [],
+  "data": {
+    "rows": 25232,
+    "days": 1052,
+    "first_date": "2024-01-01",
+    "last_date": "2026-11-17",
+    "problems": [
+      "2026-11-17 有 8 个时段，常规日应为 24"
+    ]
+  },
+  "data_last": "2026-11-17",
+  "finished_at": "2026-11-17T18:05:56+00:00"
+}

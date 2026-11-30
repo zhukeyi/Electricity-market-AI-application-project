@@ -1,0 +1,62 @@
+{
+  "trade_date": "2026-11-19",
+  "ok": false,
+  "fatal": true,
+  "schedule": "运行日 2026-11-19（LA）｜可提交，剩余 0 分钟｜截止 BJ 2026-11-19 02:00 = LA 2026-11-18 10:00",
+  "expected_revenue": null,
+  "submission_path": null,
+  "steps": [
+    {
+      "name": "preflight",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "运行日在赛期 2026-11-23~2026-12-06 之外"
+    },
+    {
+      "name": "fetch",
+      "ok": true,
+      "skipped": true,
+      "warn": false,
+      "seconds": 0.031,
+      "detail": "本地已覆盖至 2026-11-18，无需抓取（需 2026-11-18）"
+    },
+    {
+      "name": "forecast",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.04,
+      "detail": "预测·blend｜1049 天历史｜价 2.2~45.3 均值 31.2"
+    },
+    {
+      "name": "optimize",
+      "ok": false,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.014,
+      "detail": "ValueError: 初始 SOC 0.698294 MWh 不在 [0.7000000000000001, 13.299999999999999] 内，无法构造可行曲线"
+    },
+    {
+      "name": "abort",
+      "ok": false,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "ValueError: 初始 SOC 0.698294 MWh 不在 [0.7000000000000001, 13.299999999999999] 内，无法构造可行曲线"
+    }
+  ],
+  "warnings": [],
+  "data": {
+    "rows": 25256,
+    "days": 1053,
+    "first_date": "2024-01-01",
+    "last_date": "2026-11-18",
+    "problems": [
+      "2026-11-18 有 8 个时段，常规日应为 24"
+    ]
+  },
+  "data_last": "2026-11-18",
+  "finished_at": "2026-11-18T17:59:43+00:00"
+}

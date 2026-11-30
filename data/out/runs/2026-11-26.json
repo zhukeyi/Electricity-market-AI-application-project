@@ -1,0 +1,70 @@
+{
+  "trade_date": "2026-11-26",
+  "ok": true,
+  "fatal": false,
+  "schedule": "运行日 2026-11-26（LA）｜可提交，剩余 6.5 小时｜截止 BJ 2026-11-26 02:00 = LA 2026-11-25 10:00",
+  "expected_revenue": 301.2783865200001,
+  "submission_path": "data/out/submission/2026-11-26/（USTC管理学院_线上组_交易决策）AI+电力市场应用大赛结果提交.csv",
+  "steps": [
+    {
+      "name": "preflight",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "时序正常，24h"
+    },
+    {
+      "name": "fetch",
+      "ok": true,
+      "skipped": true,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "已按参数跳过"
+    },
+    {
+      "name": "forecast",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.017,
+      "detail": "预测·blend｜1057 天历史｜价 13.4~52.8 均值 37.5"
+    },
+    {
+      "name": "optimize",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.01,
+      "detail": "SOC 0.703→0.702（由 2026-11-23~2026-11-25 共 3 日链式推出）｜充 14.78/放 10.68｜$301.28｜5/24 段有动作"
+    },
+    {
+      "name": "write",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.004,
+      "detail": "data/out/submission/2026-11-26/（USTC管理学院_线上组_交易决策）AI+电力市场应用大赛结果提交.csv（2338 字节）"
+    },
+    {
+      "name": "verify",
+      "ok": true,
+      "skipped": false,
+      "warn": true,
+      "seconds": 0.003,
+      "detail": "24 行 / 1 天｜通过｜模板待核实 4 项"
+    }
+  ],
+  "warnings": [
+    "verify: 24 行 / 1 天｜通过｜模板待核实 4 项"
+  ],
+  "data": {
+    "rows": 25440,
+    "days": 1060,
+    "first_date": "2024-01-01",
+    "last_date": "2026-11-25",
+    "problems": []
+  },
+  "data_last": "2026-11-25",
+  "finished_at": "2026-11-25T11:28:11+00:00"
+}

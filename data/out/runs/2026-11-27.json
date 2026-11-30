@@ -1,0 +1,68 @@
+{
+  "trade_date": "2026-11-27",
+  "ok": true,
+  "fatal": false,
+  "schedule": "运行日 2026-11-27（LA）｜可提交，剩余 3.6 小时｜截止 BJ 2026-11-27 02:00 = LA 2026-11-26 10:00",
+  "expected_revenue": null,
+  "submission_path": null,
+  "steps": [
+    {
+      "name": "preflight",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "时序正常，24h"
+    },
+    {
+      "name": "fetch",
+      "ok": true,
+      "skipped": true,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "已按参数跳过"
+    },
+    {
+      "name": "forecast",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.025,
+      "detail": "预测·blend｜1058 天历史｜价 6.1~48.4 均值 32.9"
+    },
+    {
+      "name": "optimize",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.015,
+      "detail": "SOC 0.702→0.712（由 2026-11-23~2026-11-26 共 4 日链式推出）｜充 14.78/放 10.67｜$389.52｜5/24 段有动作"
+    },
+    {
+      "name": "write",
+      "ok": true,
+      "skipped": true,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "[dry-run] 未写文件"
+    },
+    {
+      "name": "verify",
+      "ok": true,
+      "skipped": true,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "[dry-run] 无文件可校验"
+    }
+  ],
+  "warnings": [],
+  "data": {
+    "rows": 25464,
+    "days": 1061,
+    "first_date": "2024-01-01",
+    "last_date": "2026-11-26",
+    "problems": []
+  },
+  "data_last": "2026-11-26",
+  "finished_at": "2026-11-26T14:24:44+00:00"
+}

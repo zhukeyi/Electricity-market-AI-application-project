@@ -1,0 +1,70 @@
+{
+  "trade_date": "2026-11-15",
+  "ok": true,
+  "fatal": false,
+  "schedule": "运行日 2026-11-15（LA）｜可提交，剩余 3.0 小时｜截止 BJ 2026-11-15 02:00 = LA 2026-11-14 10:00",
+  "expected_revenue": 401.99171077999995,
+  "submission_path": "data/out/submission/2026-11-15/（南网测试队_线上组_交易决策）AI+电力市场应用大赛结果提交.csv",
+  "steps": [
+    {
+      "name": "preflight",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "运行日在赛期 2026-11-23~2026-12-06 之外；文件已存在，跳过重写"
+    },
+    {
+      "name": "fetch",
+      "ok": true,
+      "skipped": true,
+      "warn": false,
+      "seconds": 0.029,
+      "detail": "本地已覆盖至 2026-11-14，无需抓取（需 2026-11-14）"
+    },
+    {
+      "name": "forecast",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.037,
+      "detail": "预测·blend｜1046 天历史｜价 5.0~45.3 均值 31.0"
+    },
+    {
+      "name": "optimize",
+      "ok": true,
+      "skipped": false,
+      "warn": false,
+      "seconds": 0.014,
+      "detail": "SOC 0.700→0.707（首日，取手册 SOC0=5%）｜充 14.79/放 10.68｜$401.99｜6/24 段有动作"
+    },
+    {
+      "name": "write",
+      "ok": true,
+      "skipped": true,
+      "warn": false,
+      "seconds": 0.0,
+      "detail": "已存在，复用 （南网测试队_线上组_交易决策）AI+电力市场应用大赛结果提交.csv"
+    },
+    {
+      "name": "verify",
+      "ok": true,
+      "skipped": false,
+      "warn": true,
+      "seconds": 0.001,
+      "detail": "24 行 / 1 天｜通过｜模板待核实 2 项"
+    }
+  ],
+  "warnings": [
+    "verify: 24 行 / 1 天｜通过｜模板待核实 2 项"
+  ],
+  "data": {
+    "rows": 25176,
+    "days": 1049,
+    "first_date": "2024-01-01",
+    "last_date": "2026-11-14",
+    "problems": []
+  },
+  "data_last": "2026-11-14",
+  "finished_at": "2026-11-14T15:00:54+00:00"
+}
